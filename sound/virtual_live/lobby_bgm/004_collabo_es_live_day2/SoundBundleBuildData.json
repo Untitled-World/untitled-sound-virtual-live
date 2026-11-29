@@ -1,0 +1,21 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4125056705911263206
+  },
+  "m_Name": "SoundBundleBuildData",
+  "acfFile": "",
+  "acbFiles": [
+    {
+      "formatType": 0,
+      "assetBundleFileName": "004_collabo_es_live_day2.acb.bytes",
+      "cueSheetName": "004_collabo_es_live_day2",
+      "spilitFileNum": 0
+    }
+  ]
+}

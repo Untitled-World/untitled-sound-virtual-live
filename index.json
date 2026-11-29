@@ -1,0 +1,517 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-sound-virtual-live",
+  "kind": "sound_virtual_live",
+  "assetVersion": "7.1.0.95",
+  "updatedAt": "2026-11-29T16:12:20.888161+00:00",
+  "bundleCount": 21,
+  "fileCount": 47,
+  "totalBytes": 324550098,
+  "files": [
+    {
+      "path": "sound/virtual_live/lobby_bgm/000_joint_lon_vbs/SoundBundleBuildData.json",
+      "bundleName": "sound/virtual_live/lobby_bgm/000_joint_lon_vbs",
+      "sha256": "25d279470330a08bf4d27dd4058e8a55fad163893e74d7c8da7d57ea7fb1b3ac",
+      "size": 396,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "sound/virtual_live/lobby_bgm/000_joint_lon_vbs/000_joint_lon_vbs.wav",
+      "bundleName": "sound/virtual_live/lobby_bgm/000_joint_lon_vbs",
+      "sha256": "4eee3bdbcfa829cf9a35e57ac1f65cb5ec33379d067cbe9cd97d53c26cda2fa2",
+      "size": 14324256,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "sound/virtual_live/lobby_bgm/001_4th_live_anv/001_4th_live_anv.wav",
+      "bundleName": "sound/virtual_live/lobby_bgm/001_4th_live_anv",
+      "sha256": "0af93aeef6fce44bf3274fe86c2c9551bede37af5b27bc312dd6397279cf24b2",
+      "size": 10820860,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "sound/virtual_live/lobby_bgm/001_4th_live_anv/SoundBundleBuildData.json",
+      "bundleName": "sound/virtual_live/lobby_bgm/001_4th_live_anv",
+      "sha256": "c94a57f92309fd7d222841729804b796d431d89d8e751295e13b40e2257a826e",
+      "size": 394,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "sound/virtual_live/lobby_bgm/002_collabo_es_live_pre/SoundBundleBuildData.json",
+      "bundleName": "sound/virtual_live/lobby_bgm/002_collabo_es_live_pre",
+      "sha256": "d708e1ea8a450f75e766a47292ac216e29294b4cadce151fc0bae1675fc62ee4",
+      "size": 408,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "sound/virtual_live/lobby_bgm/002_collabo_es_live_pre/002_collabo_es_live_pre.wav",
+      "bundleName": "sound/virtual_live/lobby_bgm/002_collabo_es_live_pre",
+      "sha256": "37e9985919d0709d2ec0e192a83991d9327ffe2445322cf6a96d9bb4e4b8e817",
+      "size": 10163756,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "sound/virtual_live/lobby_bgm/003_collabo_es_live_day1/SoundBundleBuildData.json",
+      "bundleName": "sound/virtual_live/lobby_bgm/003_collabo_es_live_day1",
+      "sha256": "da1bfb75ef63d68634bf4cecbd5c02047b4ce58c1b66add4973ad859bc144d7b",
+      "size": 410,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "sound/virtual_live/lobby_bgm/003_collabo_es_live_day1/003_collabo_es_live_day1.wav",
+      "bundleName": "sound/virtual_live/lobby_bgm/003_collabo_es_live_day1",
+      "sha256": "37e9985919d0709d2ec0e192a83991d9327ffe2445322cf6a96d9bb4e4b8e817",
+      "size": 10163756,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "sound/virtual_live/lobby_bgm/004_collabo_es_live_day2/004_collabo_es_live_day2.wav",
+      "bundleName": "sound/virtual_live/lobby_bgm/004_collabo_es_live_day2",
+      "sha256": "37e9985919d0709d2ec0e192a83991d9327ffe2445322cf6a96d9bb4e4b8e817",
+      "size": 10163756,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "sound/virtual_live/lobby_bgm/004_collabo_es_live_day2/SoundBundleBuildData.json",
+      "bundleName": "sound/virtual_live/lobby_bgm/004_collabo_es_live_day2",
+      "sha256": "50e827d5a84477380541e0848129c72d35d5d1e24706bcc014981e9232252ac3",
+      "size": 410,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "sound/virtual_live/lobby_bgm/005_joint_nig_vs/SoundBundleBuildData.json",
+      "bundleName": "sound/virtual_live/lobby_bgm/005_joint_nig_vs",
+      "sha256": "1ff02039cdbc2a1c68b20ce421790aaa4a14c468b226dfd3d4bc2760b731eccd",
+      "size": 394,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "sound/virtual_live/lobby_bgm/005_joint_nig_vs/005_joint_nig_vs.wav",
+      "bundleName": "sound/virtual_live/lobby_bgm/005_joint_nig_vs",
+      "sha256": "35055d655c7ec26ebb1df67f84a2332ce8d92059d5b4589e15b0cdaf725a9463",
+      "size": 20156244,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "sound/virtual_live/lobby_bgm/006_joint_mmj_wds/SoundBundleBuildData.json",
+      "bundleName": "sound/virtual_live/lobby_bgm/006_joint_mmj_wds",
+      "sha256": "49698e536161b8963db8728d50935a468746dfbf5b72424b8cc3eabb1bdde75e",
+      "size": 396,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "sound/virtual_live/lobby_bgm/006_joint_mmj_wds/006_joint_mmj_wds.wav",
+      "bundleName": "sound/virtual_live/lobby_bgm/006_joint_mmj_wds",
+      "sha256": "d6e73abc23ec5a1f9d298ad72195da5c9a3f10e5f273e6ba26003495ec630cfe",
+      "size": 16278824,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "sound/virtual_live/lobby_bgm/007_sp_live/SoundBundleBuildData.json",
+      "bundleName": "sound/virtual_live/lobby_bgm/007_sp_live",
+      "sha256": "db6e45bfdee3a2e0bffa3a092f18a3f25feca27b736a67d0730ceed749b8c317",
+      "size": 384,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "sound/virtual_live/lobby_bgm/007_sp_live/007_sp_live.wav",
+      "bundleName": "sound/virtual_live/lobby_bgm/007_sp_live",
+      "sha256": "d0988ae829fc2c74378b52b69872d2fc3ba2715bd15f949d6150644ddab106c3",
+      "size": 11777852,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "sound/virtual_live/lobby_bgm/008_sp_live/008_sp_live.wav",
+      "bundleName": "sound/virtual_live/lobby_bgm/008_sp_live",
+      "sha256": "a228a76c6691a1f14d4ac909a0fc6284d097a1bd5cc3e814ed09c7c2d5f69a2a",
+      "size": 19437912,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "sound/virtual_live/lobby_bgm/008_sp_live/SoundBundleBuildData.json",
+      "bundleName": "sound/virtual_live/lobby_bgm/008_sp_live",
+      "sha256": "e47da091314aa33ec87eb32b2a1c871c71f07fe968a2a9a15f4245bc67b8199c",
+      "size": 384,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "sound/virtual_live/lobby_bgm/009_sp_live/SoundBundleBuildData.json",
+      "bundleName": "sound/virtual_live/lobby_bgm/009_sp_live",
+      "sha256": "fc6e568f8d9ff5e0f80376b928e40ea6326ba4c09b914e6249c05abf4a280ae0",
+      "size": 384,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "sound/virtual_live/lobby_bgm/009_sp_live/009_sp_live.wav",
+      "bundleName": "sound/virtual_live/lobby_bgm/009_sp_live",
+      "sha256": "a228a76c6691a1f14d4ac909a0fc6284d097a1bd5cc3e814ed09c7c2d5f69a2a",
+      "size": 19437912,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "sound/virtual_live/lobby_bgm/010_sp_live/010_sp_live.wav",
+      "bundleName": "sound/virtual_live/lobby_bgm/010_sp_live",
+      "sha256": "482ae5976dede257fa3a7c3ae864c302b25b0dbda4d6bdc0c0e1e06c602432eb",
+      "size": 13995420,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "sound/virtual_live/lobby_bgm/010_sp_live/SoundBundleBuildData.json",
+      "bundleName": "sound/virtual_live/lobby_bgm/010_sp_live",
+      "sha256": "b6c06e1bf6b5da1dad646fc5573fcbc65792fc4330c4577c7b5ca796f2018deb",
+      "size": 384,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "sound/virtual_live/lobby_bgm/011_sp_live/011_sp_live.wav",
+      "bundleName": "sound/virtual_live/lobby_bgm/011_sp_live",
+      "sha256": "482ae5976dede257fa3a7c3ae864c302b25b0dbda4d6bdc0c0e1e06c602432eb",
+      "size": 13995420,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "sound/virtual_live/lobby_bgm/011_sp_live/SoundBundleBuildData.json",
+      "bundleName": "sound/virtual_live/lobby_bgm/011_sp_live",
+      "sha256": "46bed38ddda885ccc0f44b42bcc259b625a6bf7241f93f15b134c14376950b49",
+      "size": 384,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "sound/virtual_live/lobby_bgm/1st_live_lon/1st_live_lon.wav",
+      "bundleName": "sound/virtual_live/lobby_bgm/1st_live_lon",
+      "sha256": "0dc5106694d0dc70baad555744885b073fffc82d875fc516b9e4d5bedac4df83",
+      "size": 7299360,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "sound/virtual_live/lobby_bgm/1st_live_lon/SoundBundleBuildData.json",
+      "bundleName": "sound/virtual_live/lobby_bgm/1st_live_lon",
+      "sha256": "ca30ea3da194386ba77165b6bbcf15232df8dcd15385f1995345f31892f7fd8b",
+      "size": 386,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "sound/virtual_live/lobby_bgm/1st_live_mmj/1st_live_mmj.wav",
+      "bundleName": "sound/virtual_live/lobby_bgm/1st_live_mmj",
+      "sha256": "664748da672134c570015ef45340575983a438207611a3b389e04d5f9d824a33",
+      "size": 9864236,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "sound/virtual_live/lobby_bgm/1st_live_mmj/SoundBundleBuildData.json",
+      "bundleName": "sound/virtual_live/lobby_bgm/1st_live_mmj",
+      "sha256": "032aa657b1d0616af2a0d224a6b04c33ffd7be6765b4cd33e24f2960c864f3dd",
+      "size": 386,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "sound/virtual_live/lobby_bgm/1st_live_nig/SoundBundleBuildData.json",
+      "bundleName": "sound/virtual_live/lobby_bgm/1st_live_nig",
+      "sha256": "6907c567836b873967942d73327a4f4540f25ac2967fc57b6f67020186af3687",
+      "size": 386,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "sound/virtual_live/lobby_bgm/1st_live_nig/1st_live_nig.wav",
+      "bundleName": "sound/virtual_live/lobby_bgm/1st_live_nig",
+      "sha256": "cb8171692c64cac3c88dcd6af5f2fc8f116c2a66e7eaccd98752449a9b1c8111",
+      "size": 18092584,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "sound/virtual_live/lobby_bgm/1st_live_vbs/1st_live_vbs.wav",
+      "bundleName": "sound/virtual_live/lobby_bgm/1st_live_vbs",
+      "sha256": "c0e06fbff76cc616f56611e13a8ec39865a76188db0d5ddab9b173893cb33374",
+      "size": 16556588,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "sound/virtual_live/lobby_bgm/1st_live_vbs/SoundBundleBuildData.json",
+      "bundleName": "sound/virtual_live/lobby_bgm/1st_live_vbs",
+      "sha256": "a052e1e38071aa0ca4abb496ecf6c7fac09deab733735a7964a7abad2801e284",
+      "size": 386,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "sound/virtual_live/lobby_bgm/1st_live_wnd/1st_live_wnd.wav",
+      "bundleName": "sound/virtual_live/lobby_bgm/1st_live_wnd",
+      "sha256": "b6101db33399c960643aabb170b68a265bac9d84dacba4bb7fd4d99b7e7a590e",
+      "size": 10931200,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "sound/virtual_live/lobby_bgm/1st_live_wnd/SoundBundleBuildData.json",
+      "bundleName": "sound/virtual_live/lobby_bgm/1st_live_wnd",
+      "sha256": "b3e7458cb07bb39fd47d5aed29e4c838c86a1194d9402bc23bc974a4cc732a36",
+      "size": 386,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "sound/virtual_live/lobby_bgm/2nd_live_anv/2nd_live_anv.wav",
+      "bundleName": "sound/virtual_live/lobby_bgm/2nd_live_anv",
+      "sha256": "74f38319f13e677d257da7b8ceb90071d0dbccc826db2b6efe79f7b1b42df1d6",
+      "size": 10820860,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "sound/virtual_live/lobby_bgm/2nd_live_anv/SoundBundleBuildData.json",
+      "bundleName": "sound/virtual_live/lobby_bgm/2nd_live_anv",
+      "sha256": "e30ab2fb96fe38d4e7868db121dc430036470a6e46c9762d4a7f972d9923c441",
+      "size": 386,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "sound/virtual_live/lobby_bgm/3rd_live_anv/3rd_live_anv.wav",
+      "bundleName": "sound/virtual_live/lobby_bgm/3rd_live_anv",
+      "sha256": "0af93aeef6fce44bf3274fe86c2c9551bede37af5b27bc312dd6397279cf24b2",
+      "size": 10820860,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "sound/virtual_live/lobby_bgm/3rd_live_anv/SoundBundleBuildData.json",
+      "bundleName": "sound/virtual_live/lobby_bgm/3rd_live_anv",
+      "sha256": "d798f8b93a1d2d25422e9e2e04019da50128528ca9ef5b8522267eb8e9eab618",
+      "size": 386,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "sound/virtual_live/lobby_bgm/bgm_vl_001/SoundBundleBuildData.json",
+      "bundleName": "sound/virtual_live/lobby_bgm/bgm_vl_001",
+      "sha256": "8ecf60fb3f737b5d54d666a3a629ed1c719b21f14d48427c2271880a0d4ea949",
+      "size": 382,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "sound/virtual_live/lobby_bgm/bgm_vl_001/bgm_vl_001.wav",
+      "bundleName": "sound/virtual_live/lobby_bgm/bgm_vl_001",
+      "sha256": "1631a9d0eb3e48bbd5aa0723f4025e832a02717304148a8355c5a3add37e2990",
+      "size": 9769896,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "sound/virtual_live/lobby_bgm/bgm_vl_001/bgm_vl_001-2.wav",
+      "bundleName": "sound/virtual_live/lobby_bgm/bgm_vl_001",
+      "sha256": "6b8fffe47986c0df00ad5087f51325740019083af746e7f796052746da15f5c9",
+      "size": 9769896,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "sound/virtual_live/lobby_bgm/bgm_vl_001/bgm_vl_001-3.wav",
+      "bundleName": "sound/virtual_live/lobby_bgm/bgm_vl_001",
+      "sha256": "9d5f2488758ab541a8618d1447d4acb9820ef9477cfa76d6ee293c6b0e3508f0",
+      "size": 9769896,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "sound/virtual_live/lobby_bgm/bgm_vl_001/bgm_vl_001-4.wav",
+      "bundleName": "sound/virtual_live/lobby_bgm/bgm_vl_001",
+      "sha256": "a9fe88ad2caa7d3790ae7ed6adff5739051983c414a96e34797f6542d161f8e2",
+      "size": 9769896,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "sound/virtual_live/lobby_bgm/bgm_vl_001/bgm_vl_001-5.wav",
+      "bundleName": "sound/virtual_live/lobby_bgm/bgm_vl_001",
+      "sha256": "c60496f5fca1285d5c48787fdcc0e20075e36032499d12b85e2eff74367239dd",
+      "size": 9769896,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "sound/virtual_live/lobby_bgm/bgm_vl_001/bgm_vl_001-6.wav",
+      "bundleName": "sound/virtual_live/lobby_bgm/bgm_vl_001",
+      "sha256": "4410ac4b072d3fa82bf4385ffd22d8995b5c5930673c36ee67a709639147c805",
+      "size": 9769896,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "sound/virtual_live/lobby_bgm/vlentrance_00175/SoundBundleBuildData.json",
+      "bundleName": "sound/virtual_live/lobby_bgm/vlentrance_00175",
+      "sha256": "8b3b080f08b1af7b3084918f3491b084b6f3b3994587b8e87745cb958f3f0400",
+      "size": 394,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "sound/virtual_live/lobby_bgm/vlentrance_00175/vlentrance_00175.wav",
+      "bundleName": "sound/virtual_live/lobby_bgm/vlentrance_00175",
+      "sha256": "74f38319f13e677d257da7b8ceb90071d0dbccc826db2b6efe79f7b1b42df1d6",
+      "size": 10820860,
+      "width": null,
+      "height": null
+    }
+  ],
+  "bundles": [
+    {
+      "path": "bundles/sound/virtual_live/lobby_bgm/000_joint_lon_vbs",
+      "bundleName": "sound/virtual_live/lobby_bgm/000_joint_lon_vbs",
+      "sha256": "af7df5acb80986247c748df2bf73fb10068e5fe793bd8275d077ebca87001dcc",
+      "size": 1196793
+    },
+    {
+      "path": "bundles/sound/virtual_live/lobby_bgm/001_4th_live_anv",
+      "bundleName": "sound/virtual_live/lobby_bgm/001_4th_live_anv",
+      "sha256": "791fb02098e69c025be5bc9fad22e01fa1b47c41c2d53a56fccc5f1feff72087",
+      "size": 907494
+    },
+    {
+      "path": "bundles/sound/virtual_live/lobby_bgm/002_collabo_es_live_pre",
+      "bundleName": "sound/virtual_live/lobby_bgm/002_collabo_es_live_pre",
+      "sha256": "bd0674927b117d2b9e30267e4ba2d227b6f22e79ee6176bc9975a96a1fb88967",
+      "size": 852098
+    },
+    {
+      "path": "bundles/sound/virtual_live/lobby_bgm/003_collabo_es_live_day1",
+      "bundleName": "sound/virtual_live/lobby_bgm/003_collabo_es_live_day1",
+      "sha256": "81a1ee56d233581f67e9b74ed67eb0f96a9bf1b24c8eb20e14e05ba4e122480a",
+      "size": 852169
+    },
+    {
+      "path": "bundles/sound/virtual_live/lobby_bgm/004_collabo_es_live_day2",
+      "bundleName": "sound/virtual_live/lobby_bgm/004_collabo_es_live_day2",
+      "sha256": "3a9308b271ba0d5cfd6a62c5e372b837b174371d2f730bbac71297d0d6e57ab0",
+      "size": 852179
+    },
+    {
+      "path": "bundles/sound/virtual_live/lobby_bgm/005_joint_nig_vs",
+      "bundleName": "sound/virtual_live/lobby_bgm/005_joint_nig_vs",
+      "sha256": "35d722741748d34f99db02d82eab2eb28e30f169672e1e897de26c7588db5bd8",
+      "size": 1683865
+    },
+    {
+      "path": "bundles/sound/virtual_live/lobby_bgm/006_joint_mmj_wds",
+      "bundleName": "sound/virtual_live/lobby_bgm/006_joint_mmj_wds",
+      "sha256": "ec43e79f419e1d15bb763011bc8820ae0b78dbbd67b1a1b2fff1a40fb1450a6c",
+      "size": 1360911
+    },
+    {
+      "path": "bundles/sound/virtual_live/lobby_bgm/007_sp_live",
+      "bundleName": "sound/virtual_live/lobby_bgm/007_sp_live",
+      "sha256": "05f3137d2d165f718babdbad29f4aaf1685d44bcee9ea1fe77e661b7250318e6",
+      "size": 985877
+    },
+    {
+      "path": "bundles/sound/virtual_live/lobby_bgm/008_sp_live",
+      "bundleName": "sound/virtual_live/lobby_bgm/008_sp_live",
+      "sha256": "fac4e021578a538a45c4000f0b929333a2b750aba7506459c59e486a7b3ce40d",
+      "size": 1609456
+    },
+    {
+      "path": "bundles/sound/virtual_live/lobby_bgm/009_sp_live",
+      "bundleName": "sound/virtual_live/lobby_bgm/009_sp_live",
+      "sha256": "6c365b384045add672b1034e9d79a671cc403efb4c862d01bc9b89198d02b0ce",
+      "size": 1609413
+    },
+    {
+      "path": "bundles/sound/virtual_live/lobby_bgm/010_sp_live",
+      "bundleName": "sound/virtual_live/lobby_bgm/010_sp_live",
+      "sha256": "48101c4fbe8f372fdbf4169f40af0590354ac8fc8a6ab7184fc2bcea4368defb",
+      "size": 1159322
+    },
+    {
+      "path": "bundles/sound/virtual_live/lobby_bgm/011_sp_live",
+      "bundleName": "sound/virtual_live/lobby_bgm/011_sp_live",
+      "sha256": "757a8005168a365158a3164488f4c4780845f8622cb99afb98cbc1a932838fa0",
+      "size": 1159318
+    },
+    {
+      "path": "bundles/sound/virtual_live/lobby_bgm/1st_live_lon",
+      "bundleName": "sound/virtual_live/lobby_bgm/1st_live_lon",
+      "sha256": "b63b798fad6af33b1210b3f1354c757600fde1b4eb581ad99751939cc0ef9bff",
+      "size": 614190
+    },
+    {
+      "path": "bundles/sound/virtual_live/lobby_bgm/1st_live_mmj",
+      "bundleName": "sound/virtual_live/lobby_bgm/1st_live_mmj",
+      "sha256": "921d43cb231ff68cae5f62ff1f1c305a420140cd3382d8ba1612a78fb16f5b76",
+      "size": 827564
+    },
+    {
+      "path": "bundles/sound/virtual_live/lobby_bgm/1st_live_nig",
+      "bundleName": "sound/virtual_live/lobby_bgm/1st_live_nig",
+      "sha256": "c3971d57a82aa659c79b4c5180726e2827f63c7f1d2e38d20c4ae5004ce24b1f",
+      "size": 1512944
+    },
+    {
+      "path": "bundles/sound/virtual_live/lobby_bgm/1st_live_vbs",
+      "bundleName": "sound/virtual_live/lobby_bgm/1st_live_vbs",
+      "sha256": "87595f8b445c8d206c8742d91993436d81d79ad185d65cca6abc94788519bf4b",
+      "size": 1383548
+    },
+    {
+      "path": "bundles/sound/virtual_live/lobby_bgm/1st_live_wnd",
+      "bundleName": "sound/virtual_live/lobby_bgm/1st_live_wnd",
+      "sha256": "e6f8cc821961bd01d9822d5f0082a023339c19fd0d5d2496a30a5d8c23db2f90",
+      "size": 916303
+    },
+    {
+      "path": "bundles/sound/virtual_live/lobby_bgm/2nd_live_anv",
+      "bundleName": "sound/virtual_live/lobby_bgm/2nd_live_anv",
+      "sha256": "250dc09a7a20cbee02bed5140e82a7d15c98213ac36985c6ab45a5824fd0aa4b",
+      "size": 907049
+    },
+    {
+      "path": "bundles/sound/virtual_live/lobby_bgm/3rd_live_anv",
+      "bundleName": "sound/virtual_live/lobby_bgm/3rd_live_anv",
+      "sha256": "7b85501033d0d253cb19217a7a74b44c0892e72b7a6d56b3fca58a648420edf9",
+      "size": 907463
+    },
+    {
+      "path": "bundles/sound/virtual_live/lobby_bgm/bgm_vl_001",
+      "bundleName": "sound/virtual_live/lobby_bgm/bgm_vl_001",
+      "sha256": "d114c5e6c4118cd40b5c435a1f51b040ca54d1eda0ae9ec152f0392e1b1ddc95",
+      "size": 4825417
+    },
+    {
+      "path": "bundles/sound/virtual_live/lobby_bgm/vlentrance_00175",
+      "bundleName": "sound/virtual_live/lobby_bgm/vlentrance_00175",
+      "sha256": "f069942b6a4b347e1eeaab554ae83287e94eda6c74a20699d1d5f5093168efef",
+      "size": 906985
+    }
+  ],
+  "bundleBytes": 27030358
+}
