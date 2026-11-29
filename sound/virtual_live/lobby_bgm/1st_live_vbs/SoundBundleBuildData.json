@@ -1,0 +1,21 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4125056705911263206
+  },
+  "m_Name": "SoundBundleBuildData",
+  "acfFile": "",
+  "acbFiles": [
+    {
+      "formatType": 0,
+      "assetBundleFileName": "1st_live_vbs.acb.bytes",
+      "cueSheetName": "1st_live_vbs",
+      "spilitFileNum": 0
+    }
+  ]
+}
